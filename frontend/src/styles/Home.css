@@ -1,0 +1,301 @@
+/* Home Page Specific Styles */
+
+.home-wrapper {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #f8fafc;
+}
+
+/* Hero Section Enhancements */
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    z-index: 10;
+    width: 100%;
+    max-width: 1200px;
+    padding: 0 1rem;
+    /* Removed glassmorphism box per user request */
+}
+
+.hero-title {
+    font-size: 5rem;
+    font-weight: 800;
+    margin-bottom: 1.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    line-height: 1.1;
+}
+
+.hero-subtitle {
+    font-size: 1.25rem;
+    opacity: 0.95;
+    margin-bottom: 2rem;
+    font-weight: 500;
+}
+
+/* Main Content Container */
+.home-container-inner {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+    position: relative;
+    top: -50px;
+    /* Overlap effect */
+    z-index: 20;
+}
+
+/* Dashboard Grid */
+.dashboard-overview-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-bottom: 4rem;
+}
+
+.modern-card {
+    background: white;
+    border-radius: 1.5rem;
+    padding: 2rem;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.01);
+    transition: all 0.3s ease;
+    border: 1px solid #f1f5f9;
+    position: relative;
+    overflow: hidden;
+}
+
+.modern-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+}
+
+/* Specific Card Styles */
+.card-action {
+    background: linear-gradient(135deg, #1e293b, #0f172a);
+    color: white;
+    border: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.card-action h2 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+.card-action button {
+    background: white;
+    color: #475569;
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+    font-weight: 700;
+    border-radius: 3rem;
+    border: none;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+}
+
+.card-action button:hover {
+    transform: scale(1.05);
+}
+
+.card-stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-stat.pending {
+    border-bottom: 4px solid #b91c1c;
+}
+
+.card-stat.closed {
+    border-bottom: 4px solid #15803d;
+}
+
+.card-stat h2 {
+    font-size: 1.1rem;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 1rem;
+}
+
+.stat-value {
+    font-size: 4rem;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.text-pending {
+    color: #b91c1c;
+}
+
+.text-closed {
+    color: #15803d;
+}
+
+/* Section Titles */
+.section-header {
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.section-title {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #0f172a;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 60px;
+    height: 4px;
+    background: #475569;
+    border-radius: 2px;
+}
+
+/* Requests Grid */
+.requests-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 2rem;
+}
+
+.request-card {
+    background: white;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    transition: all 0.2s;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.request-card:hover {
+    border-color: #cbd5e1;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.08);
+}
+
+.request-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.category-tag {
+    background: #f1f5f9;
+    padding: 0.25rem 0.75rem;
+    border-radius: 1rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #475569;
+}
+
+.date-tag {
+    font-size: 0.8rem;
+    color: #94a3b8;
+}
+
+.request-body {
+    flex: 1;
+}
+
+.request-location {
+    font-size: 0.85rem;
+    color: #64748b;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+}
+
+/* Empty States */
+.empty-state {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 3rem;
+    background: white;
+    border-radius: 1rem;
+    border: 2px dashed #e2e8f0;
+    color: #94a3b8;
+}
+
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .hero-content {
+        width: 95%;
+        padding: 1.5rem;
+    }
+
+    .home-container-inner {
+        padding: 2rem 1rem;
+        top: 0;
+    }
+
+    .dashboard-overview-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Dark Mode Overrides for Home */
+[data-theme="dark"] .modern-card,
+[data-theme="dark"] .request-card,
+[data-theme="dark"] .empty-state {
+    background: #1e293b;
+    border-color: white;
+    color: white;
+}
+
+[data-theme="dark"] .card-stat h2,
+[data-theme="dark"] .section-title,
+[data-theme="dark"] .request-location,
+[data-theme="dark"] .date-tag {
+    color: white;
+}
+
+[data-theme="dark"] .stat-value {
+    color: white;
+}
+
+[data-theme="dark"] .category-tag {
+    background: #334155;
+    color: white;
+}
+
+[data-theme="dark"] .request-body p {
+    color: white;
+}
+
+/* Ensure pending/closed colors usually stay red/green unless overridden */
+
+/* Review Section Card */
+.review-card {
+    background: white;
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+[data-theme="dark"] .review-card {
+    background: #1e293b;
+    border: 1px solid white;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+}
